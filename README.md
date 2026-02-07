@@ -1,7 +1,25 @@
-
 # Python-Gaze-Face-Tracker
 
 ### Advanced Real-Time Eye, Facial Landmark, Head Pose, Gaze Direction Tracking System
+
+---
+
+## Gaze-triggered video player
+
+Play any video when you look away from the screen. Look back and it stops. Works with whatever video you want—movie clips, sports highlights, music videos, whatever.
+
+**Quick start:**
+```bash
+pip install -r requirements.txt
+# Put your video in the project folder as video.mp4, or pass any path:
+python gaze_trigger.py --video path/to/your/video.mp4
+```
+
+You’ll see a camera preview. Press **c** when you’re looking straight at the screen to calibrate. Then turn your head away—the video plays. Look back—it stops.
+
+**Keys:** `q` = quit, `c` = calibrate, `+`/`-` = adjust sensitivity (how far you need to turn before it triggers)
+
+Two versions: `gaze_trigger.py` uses VLC (best quality, needs VLC installed). `gaze_video_pygame.py` uses Pygame (no extra apps). Both accept `--video` and `--camera`.
 
 ---
 ![image](https://github.com/alireza787b/Python-Gaze-Face-Tracker/assets/30341941/08db0391-c13f-4252-9a88-9d32b77181b9)
